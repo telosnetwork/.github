@@ -165,13 +165,13 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="11.491071428571429" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="11.491071428571429" y="0" width="0" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="11.491071428571429" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="11.491071428571429" y="0" width="0" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="11.491071428571429" y="0" width="27.69642857142857" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="39.1875" y="0" width="0" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="39.1875" y="0" width="180.8125" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="11.4859437751004" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="11.4859437751004" y="0" width="0" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="11.4859437751004" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="11.4859437751004" y="0" width="0" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="11.4859437751004" y="0" width="27.68406961178046" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="39.17001338688086" y="0" width="0" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="39.17001338688086" y="0" width="180.82998661311913" height="8" fill="#8957e5"/>
                             <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="followup legend field fill-width">
@@ -185,7 +185,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#8957e5" fill-rule="evenodd" d="M5 3.254V3.25v.005a.75.75 0 110-.005v.004zm.45 1.9a2.25 2.25 0 10-1.95.218v5.256a2.25 2.25 0 101.5 0V7.123A5.735 5.735 0 009.25 9h1.378a2.251 2.251 0 100-1.5H9.25a4.25 4.25 0 01-3.8-2.346zM12.75 9a.75.75 0 100-1.5.75.75 0 000 1.5zm-8.5 4.5a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                 </svg>
-                                <span class="no-wrap">1841 <small>merged</small></span>
+                                <span class="no-wrap">1842 <small>merged</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="259.78421558279683" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="259.78421558279683" y="0" width="95.8989917697033" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="355.6832073525001" y="0" width="36.38850618821677" height="8" fill="#04133b"/>
-                    <rect mask="url(#languages-bar)" x="392.0717135407169" y="0" width="32.77239822647609" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="424.844111767193" y="0" width="12.565972560540194" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="437.4100843277332" y="0" width="8.664168078357644" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="446.07425240609086" y="0" width="7.167203804727018" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="453.2414562108179" y="0" width="6.758543789182153" height="8" fill="#AA6746"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="259.7825505737827" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="259.7825505737827" y="0" width="95.898377133878" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="355.6809277076607" y="0" width="36.38827296700016" height="8" fill="#04133b"/>
+                    <rect mask="url(#languages-bar)" x="392.06920067466086" y="0" width="32.7721881816189" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="424.84138885627976" y="0" width="12.565892022707908" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="437.4072808789877" y="0" width="8.66505667728659" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="446.07233755627425" y="0" width="7.169161971402955" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="453.2414995276772" y="0" width="6.758500472322789" height="8" fill="#AA6746"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -307,7 +307,7 @@
                 </div>
             </section>
             <footer>
-                <span>Last updated 18 Dec 2026, 03:16:14  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 19 Dec 2026, 03:09:50  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
